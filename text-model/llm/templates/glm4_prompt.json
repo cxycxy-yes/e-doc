@@ -1,0 +1,9 @@
+{
+    "description":"",
+    "prompt_input":" 对输入句子进行语法纠错，并输出正确的句子。 Input:{source} ",
+    "align_prompt":" 对齐Input中用 分隔的两个句子，并输出没有语法错误的句子。 Input:{input} ",
+    "prompt_no_input":"",
+    "response_split":" <|assistant|>",
+    "user_token":"<|user|>",
+    "assistant_token":"<|assistant|>"
+}

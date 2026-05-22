@@ -1,0 +1,2 @@
+# Project exclude paths
+/text-web/src/views/EditorPages/Components/tiptap/extensions/BubbleMenu.d.ts
